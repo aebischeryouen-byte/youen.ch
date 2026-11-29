@@ -291,3 +291,9 @@ footer .ai{flex:1 1 320px;text-align:center;text-transform:none;letter-spacing:.
 /* new logo: a bit larger so the fine strokes read */
 .lo .lg{width:44px;height:44px}
 @media (max-width:860px){.lo .lg{width:36px;height:36px}}
+
+/* header: Youen.ch wordmark (desktop), Y-rocket signet (phone) */
+.lo .sc{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.lo .lg.wm{height:58px;width:132px;color:var(--ch)}
+.lo .lg.sg{display:none}
+@media (max-width:860px){.lo .lg.wm{display:none}.lo .lg.sg{display:block;width:38px;height:38px}}
